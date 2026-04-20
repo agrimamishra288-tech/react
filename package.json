@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "emotions": "^0.0.1",
+    "styled-components": "^6.4.0",
+    "tailwindcss": "^4.2.2"
+  }
+}
